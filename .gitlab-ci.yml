@@ -1,0 +1,13 @@
+pages:
+  stage: deploy
+
+  script:
+    - mkdir -p public/api
+    - cp api/get-ram.json public/api/get-ram.json
+
+  artifacts:
+    paths:
+      - public
+
+  only:
+    - main
